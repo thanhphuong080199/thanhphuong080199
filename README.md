@@ -51,14 +51,8 @@ Senior Software Engineer, professional deleter of unnecessary code. My favorite 
 
 ## 🚀 Currently Building
 
-<a href="https://github.com/thanhphuong080199/pocket-library">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=thanhphuong080199&repo=pocket-library&theme=dark" />
-</a>
-<a href="https://github.com/thanhphuong080199/ascii-profile-readme-generator">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=thanhphuong080199&repo=ascii-profile-readme-generator&theme=dark" />
-</a>
-<a href="https://github.com/thanhphuong080199/foodscan-vn">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=thanhphuong080199&repo=foodscan-vn&theme=dark" />
+<a href="https://github.com/thanhphuong080199/harness-improvement-loop">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=thanhphuong080199&repo=harness-improvement-loop&theme=dark" />
 </a>
 
 ## 🧰 Tech Stack
